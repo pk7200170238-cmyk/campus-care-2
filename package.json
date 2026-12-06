@@ -1,0 +1,12 @@
+{
+  "name": "campus-care",
+  "version": "1.0.0",
+  "description": "Campus Care website with appointment and concern forms",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.21.0",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^8.0.0"
+  }
+}
